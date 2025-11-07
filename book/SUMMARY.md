@@ -6,6 +6,7 @@
 - [Architecture](architecture.md)
   - [Node System](architecture/node_system.md)
   - [Components](architecture/components.md) 
+  - [Transaction simulation](architecture/tx_simulation.md)
   - [State management](architecture/state_management.md)
 - [Tips & tricks](tips_and_tricks.md)
   - [Custom messages](tips_and_tricks/custom_messages.md)
